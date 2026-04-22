@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "567649929966",
+    "project_id": "yehia-8aaaf",
+    "storage_bucket": "yehia-8aaaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567649929966:android:b0318b9d64071b20c141ff",
+        "android_client_info": {
+          "package_name": "com.example.workout_logger"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPHLwcVgfZTj_saO9ng4bC1Y0VUT3TDQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:567649929966:android:0e9047de51dadc0cc141ff",
+        "android_client_info": {
+          "package_name": "yehia_282.adwsad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPHLwcVgfZTj_saO9ng4bC1Y0VUT3TDQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
