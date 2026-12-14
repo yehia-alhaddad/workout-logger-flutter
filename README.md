@@ -1,17 +1,31 @@
-# Workout Logger
+# Workout & Health Logger (Flutter)
 
-A cross-platform mobile fitness tracking application built with Flutter and Firebase.
+A cross-platform Flutter mobile application backed by Firebase, featuring workout & goal tracking, statistics, local notifications, image picking, and Google Maps integration.
 
-## Key Features
-- Cross-platform support (Android, iOS, Web, macOS)
-- Cloud backend integration with Firebase (`firebase.json`)
-- Modular Dart architecture with unit/widget tests
+## Implemented Modules (`lib/`)
+- **State Management (`lib/providers/`):** `AuthProvider`, `GoalProvider`, `WorkoutProvider`, `ThemeProvider` (via `provider`)
+- **Database & Services (`lib/services/`):** `auth_service.dart`, `goal_db_service.dart`, `workout_db_service.dart`, `alert_service.dart`, `symptom_service.dart`
+- **Screens (`lib/screens/`, `lib/pages/`):** Workout CRUD (`add_edit_workout_screen.dart`, `workout_detail_screen.dart`), `goals_screen.dart`, `history_screen.dart`, `stats_screen.dart`, `map_page.dart`, role dashboards (`AdminDashboardScreen.dart`, `Doctor_dashboard.dart`, `AppointmentsScreen.dart`), and authentication flows
+- **Models & Repositories (`lib/models/`, `lib/repositories/`):** Structured data models and repository abstractions for workouts, goals, users, alerts, and symptoms
 
-## Project Structure
-- `lib/` — Flutter/Dart application source code
-- `assets/` — Images, icons, and static assets
-- `test/` — Automated test suite
-- `pubspec.yaml` — Package dependencies and app configuration
+## Repository Structure
+``text
+├── lib/
+│   ├── main.dart
+│   ├── firebase_options.dart
+│   ├── models/
+│   ├── providers/
+│   ├── repositories/
+│   ├── routes/
+│   ├── screens/
+│   ├── pages/
+│   ├── services/
+│   └── widgets/
+├── assets/images/
+├── test/
+├── pubspec.yaml
+└── firebase.json
+``
 
 ## Tech Stack
-- Flutter, Dart, Firebase
+- Flutter / Dart (SDK `^3.5.0`), Firebase, `provider`, `google_maps_flutter`, `flutter_local_notifications`, `image_picker`
